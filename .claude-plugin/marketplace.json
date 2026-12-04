@@ -1,0 +1,29 @@
+{
+  "name": "formularios-seguridad-social-demandas-escritos-y-documentos",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Seguridad Social: demandas y recursos ante lo social — Contestaciones y oposiciones, Recursos, Escritos de trámite y Comunicaciones y cartas · España (14 formularios). Para reclamar prestaciones ante la Sección de lo Social: demandas de incapacidad permanente e incapacidad temporal, altas médicas, desempleo, cese de actividad de autónomos, recargo de prestaciones, responsabilidad empresarial, mejoras voluntarias, recurso de suplicación y escritos de trámite. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "formularios-seguridad-social-demandas-escritos-y-documentos",
+      "source": "./",
+      "description": "Seguridad Social: demandas y recursos ante lo social — Contestaciones y oposiciones, Recursos, Escritos de trámite y Comunicaciones y cartas · España (14 formularios). Para reclamar prestaciones ante la Sección de lo Social: demandas de incapacidad permanente e incapacidad temporal, altas médicas, desempleo, cese de actividad de autónomos, recargo de prestaciones, responsabilidad empresarial, mejoras voluntarias, recurso de suplicación y escritos de trámite. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "seguridad social",
+        "ss-demandas"
+      ]
+    }
+  ]
+}
